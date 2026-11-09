@@ -970,6 +970,8 @@ var handyClicksEditor = {
 		var tn = document.tooltipNode;
 		if(!tn)
 			return false;
+		if(tn.localName == "button" && tn.parentNode && tn.parentNode.localName == "button")
+			tn = tn.parentNode;
 		var msg  = tn.getAttribute("hc_tooltipMessage") || "";
 		var note = tn.getAttribute("hc_tooltipNote")    || "";
 		var wrn  = tn.getAttribute("hc_tooltipWarning") || "";
