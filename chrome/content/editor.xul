@@ -103,12 +103,6 @@
 	</keyset>
 
 	<popupset id="hc-editor-popups">
-		<menupopup id="hc-editor-editCodeContext"
-			onpopupshowing="return handyClicksEditor.initEditCodeContext();">
-			<menuitem id="hc-editor-renameFileData" class="menuitem-iconic hc-iconic" command="hc-editor-cmd-renameFileData" />
-			<menuseparator />
-			<menuitem id="hc-editor-removeFileData" class="menuitem-iconic hc-iconic" command="hc-editor-cmd-removeFileData" />
-		</menupopup>
 		<tooltip id="hc-editor-labelTip" orient="vertical" onpopupshowing="return handyClicksEditor.initLabelTip(this);">
 			<label id="hc-editor-labelTip-message" value="" />
 			<description id="hc-editor-labelTip-note" />
@@ -308,9 +302,16 @@
 										<hbox id="hc-editor-funcCustomTabboxToolbar" class="hcTabsToolbar"
 											oncommand="event.stopPropagation();">
 											<button class="hcEditCodeButton hcFloatButton hc-iconic"
+												type="menu-button"
 												command="hc-editor-cmd-editCode"
-												hc_key="hc-editor-key-editCode,hc-editor-key-editCode2"
-												context="hc-editor-editCodeContext" />
+												hc_key="hc-editor-key-editCode,hc-editor-key-editCode2">
+												<menupopup onpopupshowing="return handyClicksEditor.initEditCodeContext();"
+													oncommand="event.stopPropagation();">
+													<menuitem class="menuitem-iconic hc-iconic" command="hc-editor-cmd-renameFileData" />
+													<menuseparator />
+													<menuitem class="menuitem-iconic hc-iconic" command="hc-editor-cmd-removeFileData" />
+												</menupopup>
+											</button>
 											<button class="hcCodeToFileButton hcFloatButton hc-iconic"
 												command="hc-editor-cmd-codeToFile"
 												hc_key="hc-editor-key-codeToFile" />
@@ -388,9 +389,16 @@
 						<hbox id="hc-editor-customTypeTabboxToolbar" class="hcTabsToolbar"
 							oncommand="event.stopPropagation();">
 							<button class="hcEditCodeButton hcFloatButton hc-iconic"
+								type="menu-button"
 								command="hc-editor-cmd-editCode"
-								hc_key="hc-editor-key-editCode,hc-editor-key-editCode2"
-								context="hc-editor-editCodeContext" />
+								hc_key="hc-editor-key-editCode,hc-editor-key-editCode2">
+								<menupopup onpopupshowing="return handyClicksEditor.initEditCodeContext();"
+									oncommand="event.stopPropagation();">
+									<menuitem class="menuitem-iconic hc-iconic" command="hc-editor-cmd-renameFileData" />
+									<menuseparator />
+									<menuitem class="menuitem-iconic hc-iconic" command="hc-editor-cmd-removeFileData" />
+								</menupopup>
+							</button>
 							<button class="hcCodeToFileButton hcFloatButton hc-iconic"
 								command="hc-editor-cmd-codeToFile"
 								hc_key="hc-editor-key-codeToFile" />

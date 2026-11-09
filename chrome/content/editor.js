@@ -1889,6 +1889,7 @@ var handyClicksEditor = {
 				return "";
 		}
 		var fd = new String(path);
+		fd.tabbox = tabbox;
 		fd.editor = editor;
 		fd.file = file;
 		return fd;
@@ -1903,7 +1904,7 @@ var handyClicksEditor = {
 				this.getLocalized("title"),
 				this.getLocalized("removeFileConfirm").replace("%f", path),
 				window,
-				this.$("hc-editor-removeFileData")
+				path.tabbox.getElementsByAttribute("command", "hc-editor-cmd-removeFileData")[0]
 			);
 			if(!confirmed)
 				return;

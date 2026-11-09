@@ -230,10 +230,10 @@ tabbox[hc_pasted="false"] {
 .hcOpenCodeButton {
 	-moz-image-region: rect(64px 64px 80px 48px);
 }
-#hc-editor-renameFileData {
+.hc-iconic[command="hc-editor-cmd-renameFileData"] {
 	-moz-image-region: rect(64px 96px 80px 80px);
 }
-#hc-editor-removeFileData {
+.hc-iconic[command="hc-editor-cmd-removeFileData"] {
 	-moz-image-region: rect(64px 80px 80px 64px);
 }
 .hcEditCodeButton[hc_fileNotFound="true"],
@@ -254,6 +254,9 @@ menuitem[hc_extNotAvailable][hc_sets="none"] {
 }
 :root[hc_isDarkFont="true"] .hcEditCodeButton[hc_fileNotFound="false"] {
 	color: #00e;
+}
+.hcEditCodeButton > .button-menubutton-button {
+	margin: -3px 1px -3px -5px !important; /* Compensation for borders */
 }
 :root[hc_hasCrashBackup] .hcOpenCodeButton {
 	outline: 1px solid red;
@@ -393,11 +396,13 @@ menulist[hc_aboutConfigEntry] .menulist-label,
 	padding-top: 0;
 	padding-bottom: 0;
 }
-:root[hc_compactUI="true"] .hcTabsToolbar > .hcFloatButton > .button-box {
+:root[hc_compactUI="true"] .hcTabsToolbar > .hcFloatButton > .button-box,
+:root[hc_compactUI="true"] .hcTabsToolbar > .hcFloatButton > .button-menubutton-button > .button-box {
 	padding-top: 0 !important;
 	padding-bottom: 0 !important;
 }
-:root[hc_compactUI="true"][hc_slimFloatButtons="false"] .hcTabsToolbar > .hcFloatButton > .button-box {
+:root[hc_compactUI="true"][hc_slimFloatButtons="false"] .hcTabsToolbar > .hcFloatButton > .button-box,
+:root[hc_compactUI="true"][hc_slimFloatButtons="false"] .hcTabsToolbar > .hcFloatButton > .button-menubutton-button > .button-box {
 	margin-top: -1px !important;
 	margin-bottom: -1px !important;
 }
