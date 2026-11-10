@@ -1865,13 +1865,11 @@ var handyClicksEditor = {
 		this.doEditorCommand("hc-editor-cmd-openCode", "loadFromFile", true);
 		this.checkForCrashBackups(100, true);
 	},
-	initEditCodeContext: function() {
+	initEditCodeContext: function(mp) {
 		var path = this.getFileDataPath();
-		if(path == undefined)
-			return false;
+		mp.setAttribute("hc_noLinkedFile", path == undefined);
 		this.$("hc-editor-cmd-renameFileData").setAttribute("disabled", !path);
 		this.$("hc-editor-cmd-removeFileData").setAttribute("disabled", !path);
-		return true;
 	},
 	getFileDataPath: function() {
 		var tabbox = this.selectedTabbox;

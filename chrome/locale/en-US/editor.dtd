@@ -93,6 +93,7 @@ Don't translate:
 <!ENTITY hc.editor.editCodeTip "Edit code in external editor…">
 <!ENTITY hc.editor.removeFile "Remove file">
 <!ENTITY hc.editor.renameFile "Rename file…">
+<!ENTITY hc.editor.noFile "Not used linked file">
 <!ENTITY hc.editor.codeToFile "To file">
 <!ENTITY hc.editor.codeToFileTip "Use linked file to store code">
 <!ENTITY hc.editor.openScriptsDir "Scripts…">

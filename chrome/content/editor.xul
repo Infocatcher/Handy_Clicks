@@ -305,8 +305,9 @@
 												type="menu-button"
 												command="hc-editor-cmd-editCode"
 												hc_key="hc-editor-key-editCode,hc-editor-key-editCode2">
-												<menupopup onpopupshowing="return handyClicksEditor.initEditCodeContext();"
+												<menupopup class="hcEditCodeButtonMenu" onpopupshowing="handyClicksEditor.initEditCodeContext(this);"
 													oncommand="event.stopPropagation();">
+													<menuitem class="hcEditCodeNoFile" label="&hc.editor.noFile;" disabled="true" />
 													<menuitem class="menuitem-iconic hc-iconic" command="hc-editor-cmd-renameFileData" />
 													<menuseparator />
 													<menuitem class="menuitem-iconic hc-iconic" command="hc-editor-cmd-removeFileData" />
@@ -392,8 +393,9 @@
 								type="menu-button"
 								command="hc-editor-cmd-editCode"
 								hc_key="hc-editor-key-editCode,hc-editor-key-editCode2">
-								<menupopup onpopupshowing="return handyClicksEditor.initEditCodeContext();"
+								<menupopup class="hcEditCodeButtonMenu" onpopupshowing="handyClicksEditor.initEditCodeContext(this);"
 									oncommand="event.stopPropagation();">
+									<menuitem class="hcEditCodeNoFile" label="&hc.editor.noFile;" disabled="true" />
 									<menuitem class="menuitem-iconic hc-iconic" command="hc-editor-cmd-renameFileData" />
 									<menuseparator />
 									<menuitem class="menuitem-iconic hc-iconic" command="hc-editor-cmd-removeFileData" />

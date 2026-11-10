@@ -236,6 +236,12 @@ tabbox[hc_pasted="false"] {
 .hc-iconic[command="hc-editor-cmd-removeFileData"] {
 	-moz-image-region: rect(64px 80px 80px 64px);
 }
+.hcEditCodeButtonMenu[hc_noLinkedFile="true"] > .hcEditCodeNoFile ~ * {
+	display: none;
+}
+.hcEditCodeButtonMenu[hc_noLinkedFile="false"] > .hcEditCodeNoFile {
+	display: none;
+}
 .hcEditCodeButton[hc_fileNotFound="true"],
 #hc-editor-itemTypes[hc_extNotAvailable] .menulist-label,
 menuitem[hc_extNotAvailable] {
