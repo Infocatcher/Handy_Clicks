@@ -263,6 +263,9 @@ menuitem[hc_extNotAvailable][hc_sets="none"] {
 }
 .hcEditCodeButton > .button-menubutton-button {
 	margin: -3px 1px -3px -5px !important; /* Compensation for borders */
+	/* Unify width with other buttons */
+	padding-left: 2px !important;
+	padding-right: 2px !important;
 }
 :root[hc_hasCrashBackup] .hcOpenCodeButton {
 	outline: 1px solid red;
