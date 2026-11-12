@@ -242,12 +242,12 @@ tabbox[hc_pasted="false"] {
 .hcEditCodeButtonMenu[hc_noLinkedFile="false"] > .hcEditCodeNoFile {
 	display: none;
 }
-.hcEditCodeButton[hc_fileNotFound="true"],
+.hcEditCodeButton[hc_fileNotFound="true"] > .button-menubutton-button,
 #hc-editor-itemTypes[hc_extNotAvailable] .menulist-label,
 menuitem[hc_extNotAvailable] {
 	color: #f22;
 }
-:root[hc_isDarkFont="true"] .hcEditCodeButton[hc_fileNotFound="true"],
+:root[hc_isDarkFont="true"] .hcEditCodeButton[hc_fileNotFound="true"] > .button-menubutton-button,
 :root[hc_isDarkFont="true"] #hc-editor-itemTypes[hc_extNotAvailable] .menulist-label,
 :root[hc_isDarkFont="true"] menuitem[hc_extNotAvailable] {
 	color: #c00;
@@ -255,10 +255,10 @@ menuitem[hc_extNotAvailable] {
 menuitem[hc_extNotAvailable][hc_sets="none"] {
 	display: none;
 }
-.hcEditCodeButton[hc_fileNotFound="false"] {
+.hcEditCodeButton[hc_fileNotFound="false"] > .button-menubutton-button {
 	color: #aaf;
 }
-:root[hc_isDarkFont="true"] .hcEditCodeButton[hc_fileNotFound="false"] {
+:root[hc_isDarkFont="true"] .hcEditCodeButton[hc_fileNotFound="false"] > .button-menubutton-button {
 	color: #00e;
 }
 .hcEditCodeButton > .button-menubutton-button {
