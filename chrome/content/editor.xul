@@ -308,9 +308,9 @@
 												<menupopup class="hcEditCodeButtonMenu" onpopupshowing="handyClicksEditor.initEditCodeContext(this);"
 													oncommand="event.stopPropagation();">
 													<menuitem class="hcEditCodeNoFile" label="&hc.editor.noFile;" disabled="true" />
-													<menuitem class="menuitem-iconic hc-iconic" command="hc-editor-cmd-renameFileData" />
-													<menuseparator />
-													<menuitem class="menuitem-iconic hc-iconic" command="hc-editor-cmd-removeFileData" />
+													<menuitem class="menuitem-iconic hc-iconic hcEditCodeForFile" command="hc-editor-cmd-renameFileData" />
+													<menuseparator class="hcEditCodeForFile" />
+													<menuitem class="menuitem-iconic hc-iconic hcEditCodeForFile" command="hc-editor-cmd-removeFileData" />
 												</menupopup>
 											</button>
 											<button class="hcCodeToFileButton hcFloatButton hc-iconic"
