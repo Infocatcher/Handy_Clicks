@@ -562,23 +562,23 @@ treechildren::-moz-tree-checkbox(hc_checkbox, checked, hc_old) {
 	display: none;
 }
 
-checkbox[id^="hc-sets-disallowMousemove-"],
-#hc-sets-action-button > radio {
+checkbox[id^="hc-sets-disallowMousemove-"] > .checkbox-label-box,
+#hc-sets-action-button > radio > .radio-label-box {
 	list-style-image: url("icons16.png");
 }
-checkbox[id^="hc-sets-disallowMousemove-"] .checkbox-label-box {
+checkbox[id^="hc-sets-disallowMousemove-"] > .checkbox-label-box {
 	-moz-box-align: center;
 }
-#hc-sets-disallowMousemove-0,
-#hc-sets-action-button > radio[value="Left"] {
+#hc-sets-disallowMousemove-0 > .checkbox-label-box,
+#hc-sets-action-button > radio[value="Left"] > .radio-label-box {
 	-moz-image-region: rect(0 48px 16px 32px);
 }
-#hc-sets-disallowMousemove-1,
-#hc-sets-action-button > radio[value="Middle"] {
+#hc-sets-disallowMousemove-1 > .checkbox-label-box,
+#hc-sets-action-button > radio[value="Middle"] > .radio-label-box {
 	-moz-image-region: rect(0 64px 16px 48px);
 }
-#hc-sets-disallowMousemove-2,
-#hc-sets-action-button > radio[value="Right"] {
+#hc-sets-disallowMousemove-2 > .checkbox-label-box,
+#hc-sets-action-button > radio[value="Right"] > .radio-label-box {
 	-moz-image-region: rect(0 80px 16px 64px);
 }
 
