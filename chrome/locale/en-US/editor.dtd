@@ -1,6 +1,6 @@
 <!-- Editor -->
 <!ENTITY hc.editor.title "Handy Clicks: Editor">
-<!ENTITY hc.editor.defaultWindowWidth "700">
+<!ENTITY hc.editor.defaultWindowWidth "730">
 <!ENTITY hc.editor.defaultWindowHeight "500">
 <!ENTITY hc.editor.apply "Apply">
 <!ENTITY hc.editor.delete "Delete">
