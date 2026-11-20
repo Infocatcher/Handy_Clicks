@@ -1865,6 +1865,14 @@ var handyClicksEditor = {
 		this.doEditorCommand("hc-editor-cmd-openCode", "loadFromFile", true);
 		this.checkForCrashBackups(100, true);
 	},
+	toggleEditCodeMenu: function(e) {
+		if(e.button != 2 || this.hasModifier(e))
+			return;
+		var menuBtn = e.currentTarget;
+		if(e.target != menuBtn)
+			return;
+		menuBtn.open = !menuBtn.open;
+	},
 	initEditCodeContext: function(mp) {
 		var path = this.getFileDataPath();
 		mp.setAttribute("hc_noLinkedFile", path == undefined);
