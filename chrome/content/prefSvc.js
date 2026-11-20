@@ -456,7 +456,7 @@ var handyClicksPrefSvc = {
 	},
 	getSourcePath: function(code) {
 		// Usage: "//> path/to/file.js"
-		return /^\/\/>\s*([^\n\r]+\.\w+)(?:[\r\n]|$)/.test(code) && RegExp.$1;
+		return /^\/\/>\s*([^\n\r]+)(?:[\r\n]|$)/.test(code) && RegExp.$1;
 	},
 	_fnCache: { __proto__: null },
 	expandCode: function expandCode(code) {
