@@ -1879,6 +1879,17 @@ var handyClicksEditor = {
 		this.$("hc-editor-cmd-renameFileData").setAttribute("disabled", !path);
 		this.$("hc-editor-cmd-removeFileData").setAttribute("disabled", !path);
 	},
+	handleContextMenuCommand: function(e) {
+		var mi = e.target;
+		if(
+			mi.localName == "menuitem"
+			&& mi.getAttribute("disabled") != "true"
+			&& !this.hasModifier(e)
+		) {
+			this.ut.closeMenus(mi);
+			mi.doCommand();
+		}
+	},
 	getFileDataPath: function() {
 		var tabbox = this.selectedTabbox;
 		if(tabbox.collapsed)
