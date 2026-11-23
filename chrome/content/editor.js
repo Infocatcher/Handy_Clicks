@@ -1522,7 +1522,9 @@ var handyClicksEditor = {
 	openShortcutsMenu: function(e) {
 		if(this.editorTabIndex != this.INDEX_SHORTCUT)
 			this.editorTabIndex = this.INDEX_SHORTCUT;
-		if(e) {
+		var menuBtn = this.$("hc-editor-savedShortcuts");
+		var open = !menuBtn.open;
+		if(open && e) {
 			var mp = this.$("hc-editor-savedShortcutsPopup");
 			var anchor = e.currentTarget.id == "hc-editor-renameShortcutToolbar"
 				? e.currentTarget
@@ -1533,8 +1535,8 @@ var handyClicksEditor = {
 				y: anchorBo.screenY + anchorBo.height
 			};
 		}
-		this.$("hc-editor-savedShortcuts").open = true;
-		if(e && mp)
+		menuBtn.open = open;
+		if(open && e && mp)
 			delete mp.__hcXY;
 	},
 	loadSavedShortcuts: function(e) {
