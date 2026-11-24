@@ -86,6 +86,7 @@
 
 		<key id="hc-editor-key-editCode" key="e" modifiers="control,shift" command="hc-editor-cmd-editCode" />
 		<key id="hc-editor-key-editCode2" keycode="VK_F4" command="hc-editor-cmd-editCode" />
+		<key id="hc-editor-key-editCodeMenu" keycode="VK_F4" modifiers="shift" oncommand="handyClicksEditor.openEditCodeMenu();" />
 		<key id="hc-editor-key-codeToFile" key="x" modifiers="control,shift" command="hc-editor-cmd-codeToFile" />
 		<key id="hc-editor-key-openScriptsDir" key="d" modifiers="control,shift" command="hc-editor-cmd-openScriptsDir" />
 		<key id="hc-editor-key-openCode" key="o" modifiers="control,shift" command="hc-editor-cmd-openCode" />

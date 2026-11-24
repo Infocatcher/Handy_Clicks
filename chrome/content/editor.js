@@ -1843,6 +1843,13 @@ var handyClicksEditor = {
 			this.markAs(editCode, "hc_attention", "", 2);
 		}, this);
 	},
+	openEditCodeMenu: function() {
+		var tabbox = this.selectedTabbox;
+		if(tabbox.collapsed)
+			return;
+		var editCode = this.getFloatButton("hc-editor-cmd-editCode", tabbox);
+		editCode.open = true;
+	},
 	openScriptsDir: function() {
 		var tabbox = this.selectedTabbox;
 		if(tabbox.collapsed)
