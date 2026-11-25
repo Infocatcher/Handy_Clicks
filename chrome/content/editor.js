@@ -1875,7 +1875,7 @@ var handyClicksEditor = {
 		this.checkForCrashBackups(100, true);
 	},
 	toggleEditCodeMenu: function(e) {
-		if(e.button != 2 || this.hasModifier(e))
+		if(this.hasModifier(e))
 			return;
 		var menuBtn = e.currentTarget;
 		if(e.target != menuBtn)

@@ -305,7 +305,7 @@
 											<button class="hcEditCodeButton hcFloatButton hc-iconic"
 												type="menu-button"
 												command="hc-editor-cmd-editCode"
-												onclick="handyClicksEditor.toggleEditCodeMenu(event);"
+												oncontextmenu="handyClicksEditor.toggleEditCodeMenu(event);"
 												hc_key="hc-editor-key-editCode,hc-editor-key-editCode2">
 												<menupopup class="hcEditCodeButtonMenu" onpopupshowing="handyClicksEditor.initEditCodeContext(this);"
 													oncontextmenu="handyClicksEditor.handleContextMenuCommand(event);"
@@ -395,7 +395,7 @@
 							<button class="hcEditCodeButton hcFloatButton hc-iconic"
 								type="menu-button"
 								command="hc-editor-cmd-editCode"
-								onclick="handyClicksEditor.toggleEditCodeMenu(event);"
+								oncontextmenu="handyClicksEditor.toggleEditCodeMenu(event);"
 								hc_key="hc-editor-key-editCode,hc-editor-key-editCode2">
 								<menupopup class="hcEditCodeButtonMenu" onpopupshowing="handyClicksEditor.initEditCodeContext(this);"
 									oncontextmenu="handyClicksEditor.handleContextMenuCommand(event);"
