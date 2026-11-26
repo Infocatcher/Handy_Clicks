@@ -405,7 +405,10 @@ var handyClicksEditor = {
 			this.setFuncsNotes(pVal);
 		else if(pName == "editor.ui.compact")
 			this.setCompactUI(pVal);
-		else if(pName == "editor.ui.invertWindowTitle") {
+		else if(
+			pName == "editor.ui.invertWindowTitle"
+			|| pName == "sets.treeDrawMode"
+		) {
 			this.setWinTitle();
 			this.setDialogButtons();
 		}
@@ -624,8 +627,14 @@ var handyClicksEditor = {
 	setWinTitle: function() {
 		var shStr = this.ps.getShortcutStr(this.currentShortcut, true);
 		var typeItem = this.typesList.selectedItem; // menulist.label may be wrong on startup!
-		if(typeItem)
-			shStr += this.ps.spacedSep + typeItem.getAttribute("label");
+		if(typeItem) {
+			var typeLabel = typeItem.getAttribute("label");
+			var isInverseMode = this.pu.get("sets.treeDrawMode") >= 3;
+			if(isInverseMode)
+				shStr = typeLabel + this.ps.spacedSep + shStr;
+			else
+				shStr += this.ps.spacedSep + typeLabel;
+		}
 		var typeStr = this.ps.localize(this.$("hc-editor-customType").value)
 			|| this.customTypeTb.value;
 		if(typeStr)
