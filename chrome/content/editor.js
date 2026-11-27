@@ -624,13 +624,15 @@ var handyClicksEditor = {
 				setTimeout(wait, 5);
 		})();
 	},
+	get inverseDrawMode() {
+		return this.pu.get("sets.treeDrawMode") >= 3; // See ps.DRAW_INVERSE*
+	},
 	setWinTitle: function() {
 		var shStr = this.ps.getShortcutStr(this.currentShortcut, true);
 		var typeItem = this.typesList.selectedItem; // menulist.label may be wrong on startup!
 		if(typeItem) {
 			var typeLabel = typeItem.getAttribute("label");
-			var isInverseMode = this.pu.get("sets.treeDrawMode") >= 3;
-			if(isInverseMode)
+			if(this.inverseDrawMode)
 				shStr = typeLabel + this.ps.spacedSep + shStr;
 			else
 				shStr += this.ps.spacedSep + typeLabel;

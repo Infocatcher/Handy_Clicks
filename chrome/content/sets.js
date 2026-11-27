@@ -626,7 +626,7 @@ var handyClicksSets = {
 			|| dm == this.DRAW_INVERSE_INLINE;
 	},
 	modeToInline: function() {
-		return this.drawMode < 2
+		return this.drawMode < 2 // Note: also hardcoded in ed.inverseDrawMode
 			? this.DRAW_NORMAL_INLINE
 			: this.DRAW_INVERSE_INLINE;
 	},
