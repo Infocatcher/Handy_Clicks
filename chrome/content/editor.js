@@ -632,10 +632,9 @@ var handyClicksEditor = {
 		var typeItem = this.typesList.selectedItem; // menulist.label may be wrong on startup!
 		if(typeItem) {
 			var typeLabel = typeItem.getAttribute("label");
-			if(this.inverseDrawMode)
-				shStr = typeLabel + this.ps.spacedSep + shStr;
-			else
-				shStr += this.ps.spacedSep + typeLabel;
+			shStr = this.inverseDrawMode
+				? typeLabel + this.ps.spacedSep + shStr
+				: shStr + this.ps.spacedSep + typeLabel;
 		}
 		var typeStr = this.ps.localize(this.$("hc-editor-customType").value)
 			|| this.customTypeTb.value;
