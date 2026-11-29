@@ -1452,6 +1452,17 @@ var handyClicksSets = {
 		].forEach(function(id) {
 			this.$("hc-sets-cmd-" + id).setAttribute("disabled", noSel);
 		}, this);
+
+		var treeMenu = this.$("hc-sets-tree-context");
+		if(treeMenu.state == "open") this.delay(function() { // Pale Moon 53 won't close menus automatically
+			this.initTreeMenu();
+			// Force update commands
+			Array.prototype.forEach.call(treeMenu.getElementsByAttribute("command", "*"), function(mi) {
+				var cmd = mi.getAttribute("command");
+				var cmdElt = document.getElementById(cmd);
+				mi.setAttribute("disabled", cmdElt.getAttribute("disabled"));
+			}, this);
+		}, this);
 	},
 	getSelectedItems: function(opts) {
 		var rngCount = this.tSel.getRangeCount();
