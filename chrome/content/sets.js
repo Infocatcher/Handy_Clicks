@@ -1460,7 +1460,9 @@ var handyClicksSets = {
 			Array.prototype.forEach.call(treeMenu.getElementsByAttribute("command", "*"), function(mi) {
 				var cmd = mi.getAttribute("command");
 				var cmdElt = document.getElementById(cmd);
-				mi.setAttribute("disabled", cmdElt.getAttribute("disabled"));
+				var dis = cmdElt.getAttribute("disabled");
+				if(mi.getAttribute("disabled") != dis)
+					mi.setAttribute("disabled", dis);
 			}, this);
 		}, this);
 	},
