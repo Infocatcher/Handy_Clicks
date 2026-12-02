@@ -1170,7 +1170,7 @@ var handyClicksEditor = {
 	itemTypeChanged: function(type) {
 		if(this.ps.isCustomType(type))
 			this.initCustomTypesEditor(type);
-		this.updateShortcutContext();
+		this.updateShortcutContext(); // In case of changes using mouse scroll
 
 		var ml = this.typesList;
 		var hasNA = ml.hasAttribute("hc_extNotAvailable");
@@ -1393,6 +1393,7 @@ var handyClicksEditor = {
 			this.highlightUsedTypes();
 			var alreadyUsed = !!this.ju.getOwnProperty(this.ps.prefs, this.currentShortcut, this.currentType);
 			this.setShortcutRenamer(alreadyUsed);
+			this.delay(this.updateShortcutContext, this); // In case of unclosed menu
 			return;
 		}
 		var curShortcut = this.currentShortcut;
@@ -1446,6 +1447,7 @@ var handyClicksEditor = {
 		this.setWinTitle();
 		this.delay(this.setDialogButtons, this);
 		this.delay(this.setEditorButtons, this);
+		this.delay(this.updateShortcutContext, this); // In case of unclosed menu
 
 		this.fireEditorChange(this.$("hc-editor-shortcutPanel"));
 	},
@@ -1632,7 +1634,7 @@ var handyClicksEditor = {
 	},
 	updateShortcutContext: function() {
 		if(this.isPopupOpened(this.$("hc-editor-savedShortcutsPopup")))
-			this.loadSavedShortcuts(); // Changed using mouse scroll
+			this.loadSavedShortcuts();
 	},
 	isPopupOpened: function(mp) {
 		return "open" in mp.parentNode && mp.parentNode.open
