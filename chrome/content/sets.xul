@@ -115,7 +115,7 @@ preferences {
 			</hbox>
 			<spacer flex="1" />
 			<button id="hc-sets-tree-editMenu" type="menu" label="&hc.sets.editMenu;" accesskey="&hc.sets.editMenuAccesskey;">
-				<menupopup onpopupshowing="handyClicksSets.initEditMenu(this);">
+				<menupopup id="hc-sets-tree-editMenupopup" onpopupshowing="handyClicksSets.initEditMenu(this);">
 					<menuitem id="hc-sets-tree-selectAll" key="hc-sets-key-selectAll" label="&hc.sets.selectAll;"
 						oncommand="handyClicksSets.selectAll();" />
 					<menuitem id="hc-sets-tree-clearSelection" key="hc-sets-key-clearSelection" label="&hc.sets.clearSelection;"

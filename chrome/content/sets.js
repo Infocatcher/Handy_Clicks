@@ -1453,8 +1453,9 @@ var handyClicksSets = {
 			this.$("hc-sets-cmd-" + id).setAttribute("disabled", noSel);
 		}, this);
 
+		// Pale Moon 53 won't close menus automatically
 		var treeMenu = this.$("hc-sets-tree-context");
-		if(treeMenu.state == "open") this.delay(function() { // Pale Moon 53 won't close menus automatically
+		if(treeMenu.state == "open") this.delay(function() {
 			this.initTreeMenu();
 			// Force update commands
 			Array.prototype.forEach.call(treeMenu.getElementsByAttribute("command", "*"), function(mi) {
@@ -1464,6 +1465,10 @@ var handyClicksSets = {
 				if(mi.getAttribute("disabled") != dis)
 					mi.setAttribute("disabled", dis);
 			}, this);
+		}, this);
+		var editMP = this.$("hc-sets-tree-editMenupopup");
+		if(editMP.state == "open") this.delay(function() {
+			this.initEditMenu(editMP);
 		}, this);
 	},
 	getSelectedItems: function(opts) {
