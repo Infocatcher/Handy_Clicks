@@ -1455,7 +1455,7 @@ var handyClicksSets = {
 
 		// Pale Moon 53 won't close menus automatically
 		var treeMenu = this.$("hc-sets-tree-context");
-		if(treeMenu.state == "open") this.delay(function() {
+		if(this.su.isPopupOpened(treeMenu)) this.delay(function() {
 			this.initTreeMenu();
 			// Force update commands
 			Array.prototype.forEach.call(treeMenu.getElementsByAttribute("command", "*"), function(mi) {
@@ -1467,7 +1467,7 @@ var handyClicksSets = {
 			}, this);
 		}, this);
 		var editMP = this.$("hc-sets-tree-editMenupopup");
-		if(editMP.state == "open") this.delay(function() {
+		if(this.su.isPopupOpened(editMP)) this.delay(function() {
 			this.initEditMenu(editMP);
 		}, this);
 	},

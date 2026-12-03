@@ -714,6 +714,12 @@ var handyClicksSetsUtils = {
 		this.showInfoTooltip(anchor, "", hideDelay, offset, tt);
 	},
 
+	isPopupOpened: function(mp) {
+		return "state" in mp
+			? mp.state == "open"
+			: "open" in mp.parentNode && mp.parentNode.open;
+	},
+
 	setKeysDesc: function() {
 		//~ hack: show fake hidden popup with <menuitem key="keyId" /> to get descriptions
 		var de = document.documentElement;

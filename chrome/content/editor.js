@@ -1633,12 +1633,8 @@ var handyClicksEditor = {
 			this.typeRequired();
 	},
 	updateShortcutContext: function() {
-		if(this.isPopupOpened(this.$("hc-editor-savedShortcutsPopup")))
+		if(this.su.isPopupOpened(this.$("hc-editor-savedShortcutsPopup")))
 			this.loadSavedShortcuts();
-	},
-	isPopupOpened: function(mp) {
-		return "open" in mp.parentNode && mp.parentNode.open
-			|| !("state" in mp) || mp.state == "open";
 	},
 	renameShortcutOrID: function() {
 		switch(this.editorTabIndex) {
