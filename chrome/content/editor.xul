@@ -307,9 +307,11 @@
 												command="hc-editor-cmd-editCode"
 												oncontextmenu="handyClicksEditor.toggleEditCodeMenu(event);"
 												hc_key="hc-editor-key-editCode,hc-editor-key-editCode2">
-												<menupopup class="hcEditCodeButtonMenu" onpopupshowing="handyClicksEditor.initEditCodeContext(this);"
+												<menupopup class="hcEditCodeButtonMenu"
+													onpopupshowing="handyClicksEditor.initEditCodeContext(this);"
 													oncontextmenu="handyClicksEditor.handleContextMenuCommand(event);"
-													oncommand="event.stopPropagation();">
+													oncommand="event.stopPropagation();"
+													hc_key="hc-editor-key-editCodeMenu">
 													<menuitem class="hcEditCodeNoFile" label="&hc.editor.noFile;" disabled="true" />
 													<menuitem class="menuitem-iconic hc-iconic hcEditCodeForFile" command="hc-editor-cmd-renameFileData" />
 													<menuseparator class="hcEditCodeForFile" />
@@ -397,9 +399,11 @@
 								command="hc-editor-cmd-editCode"
 								oncontextmenu="handyClicksEditor.toggleEditCodeMenu(event);"
 								hc_key="hc-editor-key-editCode,hc-editor-key-editCode2">
-								<menupopup class="hcEditCodeButtonMenu" onpopupshowing="handyClicksEditor.initEditCodeContext(this);"
+								<menupopup class="hcEditCodeButtonMenu"
+									onpopupshowing="handyClicksEditor.initEditCodeContext(this);"
 									oncontextmenu="handyClicksEditor.handleContextMenuCommand(event);"
-									oncommand="event.stopPropagation();">
+									oncommand="event.stopPropagation();"
+									hc_key="hc-editor-key-editCodeMenu">
 									<menuitem class="hcEditCodeNoFile" label="&hc.editor.noFile;" disabled="true" />
 									<menuitem class="menuitem-iconic hc-iconic" command="hc-editor-cmd-renameFileData" />
 									<menuseparator />
