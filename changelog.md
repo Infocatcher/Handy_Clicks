@@ -253,10 +253,18 @@
 `+` Settings tree: added context menu item to close all opened editors.<br>
 `x` Settings: correctly update UI after about:config preferences import/reset.<br>
 `*` Now allowed any code after line with linked file header (`//> %hc_ScriptsDir%/example.js`), e.g. for legacy loader.<br>
-`*` Remove deprecated <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/substr">String.prototype.substr()</a> usage.<br>
+`*` Removed deprecated <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/substr">String.prototype.substr()</a> usage.<br>
 `+` Added .checkOtherTypes option for actions with custom type.<br>
 `x` Settings: fixed “Apply” button state after settings migration to new format.<br>
 `+` Settings: added buttons to test/preview notifications.<br>
+`x` Settings tree: fixed styles for selected tree rows in modern Firefox versions (used styles for overlay background from Firefox 29).<br>
+`x` Settings: fixed most memory leaks from sets.xul (not yet fixed strange memory leak comes from `handyClicksSets.highlightHover()` -> `handyClicksSets.getChecboxItem()` -> `nsITreeBoxObject.getCellAt()`).<br>
+`x` Fixed scripts reloader (Ctrl+Alt+R, <em>extensions.handyclicks.debug</em> = true): corrected flush caches logic, fixed encoding.<br>
+`+` Editor: added “Change ID…” button (the same F2 hotkey to rename shortcut or change ID).<br>
+`*` Editor: converted “Edit…” button into menu-button for better indication about additional menu presence (Shift+F4 hotkey to open menu).<br>
+`x` Settings: fixed iconized checkbox/radio in some themes like Compact Moon 2.9.1.<br>
+`*` Editor: also inherited inversed draw mode from settings tree in window title (<em>extensions.handyclicks.sets.treeDrawMode</em> preference ≥ 3).<br>
+`x` Workaround for Pale Moon 53: force update unclosed menus.<br>
 `*` Corrected and updated localizations.<br>
 `*` Various internal code enhancements.<br>
 
