@@ -88,7 +88,7 @@ var handyClicksSets = {
 			&& this.osVersion >= 6
 			&& matchMedia("(-moz-windows-default-theme)").matches
 		) {
-			var bg = fxVersion >= 47 ? "fix" : "true";
+			var bg = fxVersion >= 40 ? "fix" : "true";
 			this.tree.setAttribute("hc_hasOverlayBackground", bg);
 		}
 
