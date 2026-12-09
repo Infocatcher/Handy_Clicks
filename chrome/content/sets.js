@@ -1453,7 +1453,7 @@ var handyClicksSets = {
 			this.$("hc-sets-cmd-" + id).setAttribute("disabled", noSel);
 		}, this);
 
-		// Pale Moon 53 won't close menus automatically
+		// ui.popup.disable_autohide = true
 		var treeMenu = this.$("hc-sets-tree-context");
 		if(this.su.isPopupOpened(treeMenu)) this.delay(function() {
 			this.initTreeMenu();

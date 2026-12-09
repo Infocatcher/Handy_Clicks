@@ -1393,7 +1393,7 @@ var handyClicksEditor = {
 			this.highlightUsedTypes();
 			var alreadyUsed = !!this.ju.getOwnProperty(this.ps.prefs, this.currentShortcut, this.currentType);
 			this.setShortcutRenamer(alreadyUsed);
-			this.delay(this.updateShortcutContext, this); // In case of unclosed menu
+			this.delay(this.updateShortcutContext, this); // In case of unclosed menu (ui.popup.disable_autohide = true)
 			return;
 		}
 		var curShortcut = this.currentShortcut;
@@ -1447,7 +1447,7 @@ var handyClicksEditor = {
 		this.setWinTitle();
 		this.delay(this.setDialogButtons, this);
 		this.delay(this.setEditorButtons, this);
-		this.delay(this.updateShortcutContext, this); // In case of unclosed menu
+		this.delay(this.updateShortcutContext, this); // In case of unclosed menu (ui.popup.disable_autohide = true)
 
 		this.fireEditorChange(this.$("hc-editor-shortcutPanel"));
 	},

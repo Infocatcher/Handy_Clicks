@@ -264,7 +264,7 @@
 `*` Editor: converted “Edit…” button into menu-button for better indication about additional menu presence (Shift+F4 hotkey to open menu).<br>
 `x` Settings: fixed iconized checkbox/radio in some themes like Compact Moon 2.9.1.<br>
 `*` Editor: also inherited inversed draw mode from settings tree in window title (<em>extensions.handyclicks.sets.treeDrawMode</em> preference ≥ 3).<br>
-`x` Workaround for Pale Moon 53: force update unclosed menus.<br>
+`*` Update unclosed menus (for <em>ui.popup.disable_autohide</em> = true preference).<br>
 `*` Corrected and updated localizations.<br>
 `*` Various internal code enhancements.<br>
 
