@@ -2589,6 +2589,7 @@ var handyClicksSets = {
 			return;
 		if(e.button == 0 && !this.hasModifier(e)) { // Left-click to sort
 			this.ensureTreeDrawMode(col);
+			this.checkUnclosedEditMenu();
 			return;
 		}
 		if(!col.hasAttribute("primary"))
@@ -2598,6 +2599,7 @@ var handyClicksSets = {
 			this.toggleTreeContainers(this.treeCollapsed, true);
 		else
 			this.changeTreeExpandLevel(e.button == 2 ? 1 : -1);
+		this.checkUnclosedEditMenu();
 	},
 
 	isMenuButton: function(node) {
