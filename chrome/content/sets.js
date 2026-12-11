@@ -1466,6 +1466,9 @@ var handyClicksSets = {
 					mi.setAttribute("disabled", dis);
 			}, this);
 		}, this);
+		this.checkUnclosedEditMenu();
+	},
+	checkUnclosedEditMenu: function() {
 		var editMP = this.$("hc-sets-tree-editMenupopup");
 		if(this.su.isPopupOpened(editMP)) this.delay(function() {
 			this.initEditMenu(editMP);
