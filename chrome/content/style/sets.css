@@ -122,6 +122,18 @@ radio[pane="hc-sets-pane-funcs"] {
 	margin: 0 4px;
 	min-width: 3.2em;
 }
+#hc-sets-tree-searchStatistics[onclick],
+#hc-sets-tree-searchStatistics[onclick] * {
+	cursor: pointer;
+}
+#hc-sets-tree-searchStatistics[onclick]:hover {
+	opacity: 0.99;
+	color: #00e;
+}
+:root[hc_isDarkFont="false"] #hc-sets-tree-searchStatistics[onclick]:hover {
+	opacity: 0.99;
+	color: #aaf;
+}
 #hc-sets-tree-importFilesStatistics:-moz-focusring {
 	outline: 1px dotted ThreeDDarkShadow;
 }
