@@ -1454,6 +1454,10 @@ var handyClicksSets = {
 		}, this);
 
 		// ui.popup.disable_autohide = true
+		this.checkUnclosedTreeContextMenu();
+		this.checkUnclosedEditMenu();
+	},
+	checkUnclosedTreeContextMenu: function() {
 		var treeMenu = this.$("hc-sets-tree-context");
 		if(this.su.isPopupOpened(treeMenu)) this.delay(function() {
 			this.initTreeMenu();
@@ -1466,7 +1470,6 @@ var handyClicksSets = {
 					mi.setAttribute("disabled", dis);
 			}, this);
 		}, this);
-		this.checkUnclosedEditMenu();
 	},
 	checkUnclosedEditMenu: function() {
 		var editMP = this.$("hc-sets-tree-editMenupopup");
