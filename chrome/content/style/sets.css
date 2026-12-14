@@ -123,7 +123,7 @@ radio[pane="hc-sets-pane-funcs"] {
 	min-width: 3.2em;
 }
 #hc-sets-tree-searchStatistics[onclick],
-#hc-sets-tree-searchStatistics[onclick] * {
+#hc-sets-tree-searchStatistics[onclick] label {
 	cursor: pointer;
 }
 #hc-sets-tree-searchStatistics[onclick]:hover {
