@@ -15,6 +15,7 @@ var handyClicks = {
 		cancelled: false,
 		runned: false, // => stop click events
 		stopContextMenu: false, // => stop "contextmenu" event (in Linux: mousedown -> contextmenu -> ... delay ... -> click)
+		stopCommand: false, // => stop "command" event
 		allowPopupshowing: false,
 		allowEvents: false, // => allow all events while (flags.runned == false)
 		allowEditModeEvents: false,
@@ -351,6 +352,11 @@ var handyClicks = {
 	commandHandler: function(e) {
 		if(!this.enabled)
 			return;
+		if(this.flags.stopCommand) {
+			this._log(e.type + " -> flags.stopCommand -> stopEvent()");
+			this.ut.stopEvent(e);
+			return;
+		}
 		this.checkForStopEvent(e);
 		var funcObj = this.getFuncObjByEvt(e);
 		funcObj && this.functionEvent(funcObj, e);
@@ -1318,6 +1324,10 @@ var handyClicks = {
 
 		if(this.editMode) {
 			this.editMode = false;
+			this.flags.stopCommand = true;
+			this.delay(function() { // Will stop only one "command" event
+				this.flags.stopCommand = false;
+			}, this);
 			this.ui.blinkNode();
 			this.closeMenus(e.originalTarget);
 			var evtStr = this.ps.getEvtStr(e); // Should be here to get correct e.button
