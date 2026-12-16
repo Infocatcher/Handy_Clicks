@@ -395,6 +395,7 @@ preferences {
 			<preference id="notifyInWindowCorner" type="bool" name="extensions.handyclicks.notify.inWindowCorner" />
 			<preference id="notifyDontOpenTwice" type="bool" name="extensions.handyclicks.notify.dontOpenTwice" />
 			<preference id="notifyDontCloseUnderCursor" type="bool" name="extensions.handyclicks.notify.dontCloseUnderCursor" />
+			<preference id="disallowDragstart" type="bool" name="extensions.handyclicks.disallowDragstart" />
 			<preference id="disallowMousemoveDist" type="int" name="extensions.handyclicks.disallowMousemoveDist" />
 		</preferences>
 
@@ -442,6 +443,7 @@ preferences {
 		</groupbox>
 		<groupbox>
 			<caption label="&hc.sets.disallowMousemoveCaption;" />
+			<checkbox preference="disallowDragstart" label="&hc.sets.disallowDragstart;" />
 			<label value="&hc.sets.disallowMousemove;" />
 			<hbox>
 				<checkbox id="hc-sets-disallowMousemove-0" label="&hc.sets.left;" hc_requiredFor="disallowMousemove" />

@@ -436,7 +436,7 @@ var handyClicks = {
 		this.cancel();
 	},
 	dragHandler: function(e) {
-		if(!this.disallowMousemove)
+		if(!this.disallowDragstart)
 			return;
 		this._log("dragHandler -> cancel()");
 		this.cancel();
@@ -467,6 +467,7 @@ var handyClicks = {
 			var dist = this.disallowMousemoveDist = this.pu.get("disallowMousemoveDist");
 			this.disallowMousemove = dist >= 0
 				&& this.pu.get("disallowMousemoveButtons").indexOf(e.button) != -1;
+			this.disallowDragstart = this.pu.get("disallowDragstart");
 			this.mousemoveParams = {
 				dist: 0,
 				screenX: e.screenX,

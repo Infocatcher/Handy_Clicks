@@ -190,8 +190,9 @@
 <!ENTITY hc.sets.notifyDontClose "Не закрывать под курсором">
 <!ENTITY hc.sets.notifyDontOpenTwice "Не открывать одно и то же уведомление дважды">
 
-<!ENTITY hc.sets.disallowMousemoveCaption "Жесты мышью, перетаскивание">
-<!ENTITY hc.sets.disallowMousemove "Прекращать обработку кликов при перемещении мыши с зажатыми кнопками:">
+<!ENTITY hc.sets.disallowMousemoveCaption "Перетаскивание и жесты мышью">
+<!ENTITY hc.sets.disallowDragstart "Прекращать обработку кликов при начале перетаскивания">
+<!ENTITY hc.sets.disallowMousemove "Прекращать обработку кликов при перемещении мыши с зажатой кнопкой:">
 <!ENTITY hc.sets.left "Левая">
 <!ENTITY hc.sets.middle "Средняя">
 <!ENTITY hc.sets.right "Правая">
