@@ -265,6 +265,7 @@
 `x` Settings: fixed iconized checkbox/radio in some themes like Compact Moon 2.9.1.<br>
 `*` Editor: also inherited inversed draw mode from settings tree in window title (<em>extensions.handyclicks.sets.treeDrawMode</em> preference ≥ 3).<br>
 `*` Update unclosed menus (for <em>ui.popup.disable_autohide</em> = true preference).<br>
+`+` Added separate <em>extensions.handyclicks.disallowDragstart</em> preference to prevent handling after drag-and-drop start + don't prevent handling after mouse move with holded left button by default (default value for <em>extensions.handyclicks.disallowMousemoveButtons</em> preference changed from "02" to "2").<br>
 `*` Corrected and updated localizations.<br>
 `*` Various internal code enhancements.<br>
 
