@@ -227,6 +227,14 @@ var handyClicksUtils = {
 		(opts = opts || {}).inWindowCorner = true;
 		return this.notify(msg, opts);
 	},
+	setNotifyXY: function(e, once) {
+		var xy = { screenX: e.screenX, screenY: e.screenY };
+		var p = "handyClicksXY";
+		top.__defineGetter__(p, function() {
+			once && delete top[p];
+			return xy;
+		});
+	},
 	_stringifyOpts: function(o) {
 		var tmp = {};
 		for(var p in o) {

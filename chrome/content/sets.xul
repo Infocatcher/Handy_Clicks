@@ -422,7 +422,7 @@ preferences {
 							hc_requiredFor="notify notifyMessages" hc_disablePattern="0" />
 						<label value="&hc.sets.zeroForDisable;" />
 						<button label="&hc.sets.notifyTest;" hc_dependsOn="notifyMessages"
-							onmousedown="window.top.handyClicksXY = { screenX: event.screenX, screenY: event.screenY };"
+							onmousedown="handyClicksSets.ut.setNotifyXY(event, true);"
 							oncommand="handyClicksSets.ut.notify(this.label);" />
 					</row>
 					<row align="center">
@@ -432,7 +432,7 @@ preferences {
 							hc_requiredFor="notify notifyWarnings" hc_disablePattern="0" />
 						<label value="&hc.sets.zeroForDisable;" />
 						<button label="&hc.sets.notifyTest;" hc_dependsOn="notifyWarnings"
-							onmousedown="window.top.handyClicksXY = { screenX: event.screenX, screenY: event.screenY };"
+							onmousedown="handyClicksSets.ut.setNotifyXY(event, true);"
 							oncommand="handyClicksSets.ut.notifyWarning(this.label);" />
 					</row>
 				</rows>
