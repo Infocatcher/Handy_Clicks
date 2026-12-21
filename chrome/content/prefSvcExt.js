@@ -322,8 +322,10 @@ var handyClicksPrefSvcExt = {
 				this.ut.deleteTemporaryFileOnExit(file);
 			}
 		}
-		this.io.writeToFileAsync(pStr, bakFile);
-		this.ut.deleteTemporaryFileOnExit(bakFile);
+		this.io.writeToFileAsync(pStr, bakFile, function(status) {
+			if(Components.isSuccessCode(status))
+				this.ut.deleteTemporaryFileOnExit(bakFile);
+		}, this);
 		this.storage.set("testBackupCreated", true);
 	},
 
