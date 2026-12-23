@@ -144,7 +144,6 @@ var handyClicksPrefUtils = {
 		}, true);
 	},
 	switchToAboutConfigTab: function(filter) {
-		var ws = this.wu.wm.getEnumerator("navigator:browser");
 		function findTab(gBrowser) {
 			var tabs = gBrowser.tabs || gBrowser.tabContainer.childNodes;
 			for(var i = 0, l = tabs.length; i < l; ++i) {
@@ -162,17 +161,16 @@ var handyClicksPrefUtils = {
 			}
 			return null;
 		}
-		while(ws.hasMoreElements()) {
-			var win = ws.getNext();
+		var cfgTab;
+		this.wu.forEachBrowserWindow(function(win) {
 			var gBrowser = win.gBrowser || win.getBrowser();
 			var tab = findTab(gBrowser);
 			if(!tab)
-				continue;
+				return false;
 			win.focus();
-			gBrowser.selectedTab = tab;
-			return tab;
-		}
-		return null;
+			return cfgTab = gBrowser.selectedTab = tab;
+		});
+		return cfgTab;
 	},
 	openAboutConfigFilter: function(brWin, filter) {
 		brWin.focus();
