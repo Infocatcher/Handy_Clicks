@@ -126,7 +126,7 @@ var handyClicksPrefUtils = {
 		mi && this.ut.closeMenus(mi);
 		if(this.switchToAboutConfigTab(filter))
 			return;
-		var brWin = this.wu.wm.getMostRecentWindow("navigator:browser");
+		var brWin = this.wu.browserWindow;
 		if(brWin) {
 			this.openAboutConfigFilter(brWin, filter);
 			return;
