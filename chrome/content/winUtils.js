@@ -79,6 +79,23 @@ var handyClicksWinUtils = {
 		var bw = this.wm.getMostRecentWindow("navigator:browser");
 		return bw || this.isSeaMonkey && this.forEachBrowserWindow(function(w) { return (bw = w); }) && bw;
 	},
+	execInBrowserWindow: function(fn, context) {
+		var w = this.browserWindow;
+		if(w) {
+			fn.call(context || w, w);
+			return;
+		}
+		w = window.openDialog(
+			this.pu.getPref("browser.chromeURL") || "chrome://browser/content/",
+			"_blank", "chrome,all,dialog=0",
+			"about:blank",
+			null, null, null, false
+		);
+		w.addEventListener("load", function _l(e) {
+			w.removeEventListener("load", _l, true);
+			fn.call(context || w, w);
+		}, true);
+	},
 
 	getXulWin: function(win) {
 		var ci = Components.interfaces;

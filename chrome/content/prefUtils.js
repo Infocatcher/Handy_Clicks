@@ -124,24 +124,10 @@ var handyClicksPrefUtils = {
 	openAboutConfig: function(filter, mi) {
 		filter = filter || this.prefNS;
 		mi && this.ut.closeMenus(mi);
-		if(this.switchToAboutConfigTab(filter))
-			return;
-		var brWin = this.wu.browserWindow;
-		if(brWin) {
-			this.openAboutConfigFilter(brWin, filter);
-			return;
-		}
-		brWin = window.openDialog(
-			this.pu.getPref("browser.chromeURL") || "chrome://browser/content/",
-			"_blank", "chrome,all,dialog=0",
-			"about:blank",
-			null, null, null, false
-		);
-		var _this = this;
-		brWin.addEventListener("load", function _l(e) {
-			brWin.removeEventListener("load", _l, true);
-			_this.openAboutConfigFilter(brWin, filter);
-		}, true);
+		this.switchToAboutConfigTab(filter) || this.wu.execInBrowserWindow(function(win) {
+			//~ todo: handle restored session
+			this.openAboutConfigFilter(win, filter);
+		}, this);
 	},
 	switchToAboutConfigTab: function(filter) {
 		function findTab(gBrowser) {
