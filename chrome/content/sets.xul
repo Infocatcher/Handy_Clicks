@@ -941,11 +941,7 @@ preferences {
 				oncommand="handyClicksSets.reloadSettings(handyClicksSets.RELOAD_PREFS);" />
 			<menuseparator />
 			<menuitem id="hc-sets-prefs-editMode" label="Start edit mode"
-				oncommand="handyClicksSets.wu.execInBrowserWindow(function(w) {
-					w.focus();
-					var hcUI = w.handyClicksUI;
-					hcUI.editMode = !hcUI.editMode;
-				});" />
+				oncommand="handyClicksSets.toggleEditMode();" />
 			<menuseparator />
 			<menuitem id="hc-sets-prefs-miImport" class="menuitem-iconic hc-iconic" label="&hc.sets.importPrefs;"
 				oncommand="handyClicksSets.importPrefs();" />

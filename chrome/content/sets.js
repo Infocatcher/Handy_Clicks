@@ -4154,6 +4154,14 @@ var handyClicksSets = {
 		return true;
 	},
 
+	toggleEditMode: function() {
+		this.wu.execInBrowserWindow(function(w) {
+			w.focus();
+			var hcUI = w.handyClicksUI;
+			hcUI.editMode = !hcUI.editMode;
+		});
+	},
+
 	RELOAD_TREE:  1,
 	RELOAD_PREFS: 2,
 	RELOAD_ALL:   3,
