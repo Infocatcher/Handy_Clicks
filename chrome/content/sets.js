@@ -4154,6 +4154,11 @@ var handyClicksSets = {
 		return true;
 	},
 
+	initSetsMenu: function() {
+		var w = this.wu.browserWindow;
+		var hcUI = w && w.handyClicksUI;
+		this.$("hc-sets-prefs-editMode").setAttribute("hc_editMode", !!(hcUI && hcUI.editMode));
+	},
 	toggleEditMode: function() {
 		this.wu.execInBrowserWindow(function(w) {
 			w.focus();

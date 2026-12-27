@@ -926,7 +926,8 @@ preferences {
 			<menuitem command="hc-sets-cmd-importFromClipboard" key="hc-sets-key-importFromClipboard"
 				hc_key="hc-sets-key-importFromClipboard,hc-sets-key-importFromClipboard2,hc-sets-key-importFromClipboard3" />
 		</menupopup>
-		<menupopup id="hc-sets-prefsManagementPopup" position="before_start">
+		<menupopup id="hc-sets-prefsManagementPopup" position="before_start"
+			onpopupshowing="handyClicksSets.initSetsMenu();">
 			<menuitem id="hc-sets-prefs-all" class="menuitem-iconic hc-iconic" label="&hc.sets.allPrefs;"
 				oncommand="handyClicksPrefUtils.openAboutConfig();" />
 			<menuseparator />
@@ -940,7 +941,7 @@ preferences {
 			<menuitem id="hc-sets-prefs-reloadPrefs" class="hc-reloadSettings" key="hc-sets-key-reloadPrefs" label="&hc.sets.reloadPrefs;"
 				oncommand="handyClicksSets.reloadSettings(handyClicksSets.RELOAD_PREFS);" />
 			<menuseparator />
-			<menuitem id="hc-sets-prefs-editMode" label="Start edit mode"
+			<menuitem id="hc-sets-prefs-editMode" class="menuitem-iconic hc-iconic" label="Start edit mode"
 				oncommand="handyClicksSets.toggleEditMode();" />
 			<menuseparator />
 			<menuitem id="hc-sets-prefs-miImport" class="menuitem-iconic hc-iconic" label="&hc.sets.importPrefs;"

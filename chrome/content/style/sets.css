@@ -566,6 +566,13 @@ treechildren::-moz-tree-checkbox(hc_checkbox, checked, hc_old) {
 #hc-sets-tree-buttonImportCancel {
 	-moz-image-region: rect(48px 32px 64px 16px);
 }
+#hc-sets-prefs-editMode {
+	-moz-image-region: rect(48px 112px 64px 96px);
+}
+#hc-sets-prefs-editMode[hc_editMode="true"] {
+	outline: 1px solid red !important;
+	outline-offset: -1px !important;
+}
 #hc-sets-prefs-all {
 	-moz-image-region: rect(48px 96px 64px 80px);
 }
