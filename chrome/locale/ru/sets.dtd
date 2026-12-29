@@ -8,6 +8,7 @@
 
 <!ENTITY hc.sets.exportPrefs "Экспорт настроек about:config в файл…">
 <!ENTITY hc.sets.importPrefs "Импорт настроек about:config из файла…">
+<!ENTITY hc.sets.editMode "Режим редактирования">
 <!ENTITY hc.sets.reloadTree "Перезагрузить настройки кликов">
 <!ENTITY hc.sets.reloadPrefs "Перезагрузить настройки about:config">
 <!ENTITY hc.sets.reloadAllSettings "Перезагрузить все настройки">

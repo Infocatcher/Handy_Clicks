@@ -941,7 +941,7 @@ preferences {
 			<menuitem id="hc-sets-prefs-reloadPrefs" class="hc-reloadSettings" key="hc-sets-key-reloadPrefs" label="&hc.sets.reloadPrefs;"
 				oncommand="handyClicksSets.reloadSettings(handyClicksSets.RELOAD_PREFS);" />
 			<menuseparator />
-			<menuitem id="hc-sets-prefs-editMode" class="menuitem-iconic hc-iconic" label="Start edit mode"
+			<menuitem id="hc-sets-prefs-editMode" class="menuitem-iconic hc-iconic" label="&hc.sets.editMode;"
 				oncommand="handyClicksSets.toggleEditMode();" />
 			<menuseparator />
 			<menuitem id="hc-sets-prefs-miImport" class="menuitem-iconic hc-iconic" label="&hc.sets.importPrefs;"

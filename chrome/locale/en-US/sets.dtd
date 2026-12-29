@@ -8,6 +8,7 @@
 
 <!ENTITY hc.sets.exportPrefs "Export about:config preferences to file…">
 <!ENTITY hc.sets.importPrefs "Import about:config preferences from file…">
+<!ENTITY hc.sets.editMode "Edit mode">
 <!ENTITY hc.sets.reloadTree "Reload click options">
 <!ENTITY hc.sets.reloadPrefs "Reload about:config preferences">
 <!ENTITY hc.sets.reloadAllSettings "Reload all settings">

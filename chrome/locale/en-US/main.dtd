@@ -9,7 +9,7 @@
 <!ENTITY handyClicks.allPrefsAccesskey "A">
 <!ENTITY handyClicks.enableLabel "Enable Handy Clicks">
 <!ENTITY handyClicks.enableAccesskey "n">
-<!ENTITY handyClicks.editModeLabel "Start edit mode">
+<!ENTITY handyClicks.editModeLabel "Edit mode">
 <!ENTITY handyClicks.editModeAccesskey "e">
 <!ENTITY handyClicks.editModeTipHeader "Handy Clicks">
 
