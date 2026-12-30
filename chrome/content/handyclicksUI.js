@@ -431,6 +431,12 @@ var handyClicksUI = {
 			this.emtt.hidePopup();
 			this.closeEditModeNotify();
 		}
+		this.delay(function() { // For ui.popup.disable_autohide = true
+			this.wu.forEachWindow("handyclicks:settings", function(w) {
+				var hcSets = w.handyClicksSets;
+				hcSets && hcSets.initSetsMenu();
+			}, this);
+		}, this);
 	},
 	_emNotify: null,
 	notifyEditMode: function(underCursor) {
