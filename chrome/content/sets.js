@@ -4161,9 +4161,9 @@ var handyClicksSets = {
 	},
 	toggleEditMode: function() {
 		this.wu.execInBrowserWindow(function(w) {
-			w.focus();
 			var hcUI = w.handyClicksUI;
-			hcUI.editMode = !hcUI.editMode;
+			var em = hcUI.editMode = !hcUI.editMode;
+			em && w.focus();
 		});
 	},
 
